@@ -47,7 +47,7 @@
     "react-qr-code": "^2.0.18",
     "sonner": "^2.0.7",
     "tailwind-merge": "^3.6.0",
-    "ws": "^8.21.1",
+    "ws": "^8.23.0",
     "zustand": "^5.0.14"
   },
   "devDependencies": {
